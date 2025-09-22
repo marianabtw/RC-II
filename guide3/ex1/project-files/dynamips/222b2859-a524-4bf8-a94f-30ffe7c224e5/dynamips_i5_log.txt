@@ -1,0 +1,53 @@
+May 29 12:38:29.575 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+May 29 12:38:29.575 HYPERVISOR: Started on IP = localhost, TCP port = 60488.
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: hypervisor version 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex1\project-files\dynamips 
+May 29 12:38:30.044 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex1\project-files\dynamips
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex1\project-files\dynamips\342bb0d9-2582-471e-8746-381324c558bb 
+May 29 12:38:30.044 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex1\project-files\dynamips\342bb0d9-2582-471e-8746-381324c558bb
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm create R4 4 c7200 
+May 29 12:38:30.044 VM: VM R4 created.
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm set_con_tcp_port R4 5006 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: c7200 get_mac_addr R4 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm get_status R4 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm slot_add_binding R4 0 0 C7200-IO-FE 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm set_disk0 R4 0 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm set_exec_area R4 64 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm set_ios R4 C:/Users/maria/GNS3/images/IOS/c7200-adventerprisek9-mz.151-4.M2.image 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: c7200 set_mac_addr R4 ca04.54c0.0000 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm set_nvram R4 512 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm set_ram R4 512 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm get_status R4 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm slot_remove_binding R4 0 0 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm get_status R4 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm slot_add_binding R4 0 0 C7200-IO-2FE 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm get_status R4 
+May 29 12:38:30.044 HYPERVISOR: exec_cmd: vm slot_add_binding R4 1 0 PA-2FE-TX 
+May 29 12:38:32.442 HYPERVISOR: exec_cmd: nio create_udp udp-68cf3732-0b01-48da-a2e0-b761ccf4a9ab 20010 127.0.0.1 20011 
+May 29 12:38:32.740 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R4 0 0 udp-68cf3732-0b01-48da-a2e0-b761ccf4a9ab 
+May 29 12:38:32.740 HYPERVISOR: exec_cmd: vm get_status R4 
+May 29 12:38:32.803 HYPERVISOR: exec_cmd: nio create_udp udp-195dab9c-bc86-4f92-bbb1-b60d2b4f69d1 20014 127.0.0.1 20015 
+May 29 12:38:32.837 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R4 0 1 udp-195dab9c-bc86-4f92-bbb1-b60d2b4f69d1 
+May 29 12:38:32.837 HYPERVISOR: exec_cmd: vm get_status R4 
+May 29 12:38:33.583 HYPERVISOR: exec_cmd: nio create_udp udp-390bf785-7cf0-4f5b-bdb8-679fc4f0a11f 20028 127.0.0.1 20029 
+May 29 12:38:33.583 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R4 1 0 udp-390bf785-7cf0-4f5b-bdb8-679fc4f0a11f 
+May 29 12:38:33.599 HYPERVISOR: exec_cmd: vm get_status R4 
+May 29 12:39:01.291 HYPERVISOR: exec_cmd: vm set_ghost_status R4 2 
+May 29 12:39:01.291 HYPERVISOR: exec_cmd: vm set_ghost_file R4 C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex1\project-files\dynamips\c7200-adventerprisek9-mz.151-4.M2.image-512.ghost 
+May 29 12:39:01.291 HYPERVISOR: exec_cmd: vm get_status R4 
+May 29 12:39:01.297 HYPERVISOR: exec_cmd: vm set_config R4 configs\i4_startup-config.cfg configs\i4_private-config.cfg 
+May 29 12:39:01.309 HYPERVISOR: exec_cmd: vm start R4 
+May 29 12:39:31.666 HYPERVISOR: exec_cmd: vm extract_config R4 
+May 29 13:57:23.700 HYPERVISOR: exec_cmd: vm get_status R4 
+May 29 13:57:23.701 HYPERVISOR: exec_cmd: vm stop R4 
+May 29 13:57:23.848 VM: VM R4 shutdown.
+May 29 13:57:23.852 HYPERVISOR: exec_cmd: vm extract_config R4 
+May 29 13:57:44.430 HYPERVISOR: exec_cmd: vm get_status R4 
+May 29 13:57:44.438 HYPERVISOR: exec_cmd: vm extract_config R4 
+May 29 13:57:44.651 HYPERVISOR: exec_cmd: vm get_status R4 
+May 29 13:57:44.652 HYPERVISOR: exec_cmd: vm extract_config R4 
+May 29 13:57:44.657 HYPERVISOR: exec_cmd: vm delete R4 
+May 29 13:57:44.657 VM: VM R4 destroyed.
+May 29 13:57:44.659 HYPERVISOR: exec_cmd: hypervisor stop 
+May 29 13:57:44.831 HYPERVISOR: Stopped.
+May 29 13:57:44.831 GENERAL: reset done.

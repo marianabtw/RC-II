@@ -1,0 +1,23 @@
+Guide 1
+
+2.b  [conexões entre cada dispositivo]
+
+2.c 
+
+		| Result | Pkts CORE1-DST1	| Pkts CORE1-DIST3
+PC1->192.10.1.3	|    +   | ARP & ICMP (rep&req) | ==
+PC1->192.10.1.10|    -   | ARP 			| ARP
+PC1->192.20.1.2 |    +   | ARP & ICMP (rep&req) | ARP
+PC2->192.20.1.2 |    +   | ARP & ICMP (rep&req) | ARP
+PC2->192.30.1.1 |    +   | ARP & ICMP (rep&req) | ARP
+PC2->192.40.1.1 |    +   | ARP & ICMP (rep&req) | ==
+PC2->192.40.1.10|    -   | ARP			| ARP
+
+3.a Core1 has a routing table for Vlans 10, 20 and 50. Dist2 and Dist3 have a routing table for Vlan 50.
+
+3.b 
+vlan10: PC1-DIST1  DIST1-CORE1  CORE1-DIST2  DIST2-PC3 CORE1-DIST3 DIST3-PC6
+vlan20: PC2-DIST1  DIST1-CORE1  CORE1-DIST2  DIST2-PC4
+vlan30: PC5-DIST2
+vlan40: PC7-DIST3
+vlan50: Ligações entre todos os switches e CORE1

@@ -1,0 +1,63 @@
+May 31 18:13:59.558 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+May 31 18:13:59.559 HYPERVISOR: Started on IP = localhost, TCP port = 53708.
+May 31 18:13:59.973 HYPERVISOR: exec_cmd: hypervisor version 
+May 31 18:13:59.974 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide4\ex2\project-files\dynamips 
+May 31 18:13:59.974 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide4\ex2\project-files\dynamips
+May 31 18:13:59.974 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide4\ex2\project-files\dynamips\a9d1fe8e-2eab-4037-aed5-6d8a926cb0bc 
+May 31 18:13:59.974 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide4\ex2\project-files\dynamips\a9d1fe8e-2eab-4037-aed5-6d8a926cb0bc
+May 31 18:13:59.974 HYPERVISOR: exec_cmd: vm create R1 1 c7200 
+May 31 18:14:00.000 VM: VM R1 created.
+May 31 18:14:00.001 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5027 
+May 31 18:14:00.002 HYPERVISOR: exec_cmd: c7200 get_mac_addr R1 
+May 31 18:14:00.002 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 18:14:00.002 HYPERVISOR: exec_cmd: vm slot_add_binding R1 0 0 C7200-IO-FE 
+May 31 18:14:00.004 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+May 31 18:14:00.004 HYPERVISOR: exec_cmd: vm set_exec_area R1 64 
+May 31 18:14:00.006 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/maria/GNS3/images/IOS/c7200-adventerprisek9-mz.151-4.M2.image 
+May 31 18:14:00.006 HYPERVISOR: exec_cmd: c7200 set_mac_addr R1 ca01.629c.0000 
+May 31 18:14:00.007 HYPERVISOR: exec_cmd: vm set_nvram R1 512 
+May 31 18:14:00.008 HYPERVISOR: exec_cmd: vm set_ram R1 512 
+May 31 18:14:00.008 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 18:14:00.008 HYPERVISOR: exec_cmd: vm slot_remove_binding R1 0 0 
+May 31 18:14:00.009 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 18:14:00.009 HYPERVISOR: exec_cmd: vm slot_add_binding R1 0 0 C7200-IO-2FE 
+May 31 18:14:00.009 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 18:14:00.009 HYPERVISOR: exec_cmd: vm slot_add_binding R1 1 0 PA-2FE-TX 
+May 31 18:14:11.877 HYPERVISOR: exec_cmd: nio create_udp udp-6cc4fb5c-8a77-424d-bfe4-7672a4376d88 20040 127.0.0.1 20041 
+May 31 18:14:12.217 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 1 udp-6cc4fb5c-8a77-424d-bfe4-7672a4376d88 
+May 31 18:14:12.217 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 18:14:12.265 HYPERVISOR: exec_cmd: nio create_udp udp-c1a2ca33-630d-4142-a6bc-b2813980d156 20044 127.0.0.1 20045 
+May 31 18:14:12.267 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-c1a2ca33-630d-4142-a6bc-b2813980d156 
+May 31 18:14:12.268 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 18:23:05.330 HYPERVISOR: exec_cmd: vm create Ghost 0 c7200 
+May 31 18:23:05.331 VM: VM Ghost created.
+May 31 18:23:05.333 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/maria/GNS3/images/IOS/c7200-adventerprisek9-mz.151-4.M2.image 
+May 31 18:23:05.333 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+May 31 18:23:05.334 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide4\ex2\project-files\dynamips\c7200-adventerprisek9-mz.151-4.M2.image-512.ghost 
+May 31 18:23:05.334 HYPERVISOR: exec_cmd: vm set_ram Ghost 512 
+May 31 18:23:05.335 HYPERVISOR: exec_cmd: vm get_status Ghost 
+May 31 18:23:05.335 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+May 31 18:23:05.335 HYPERVISOR: exec_cmd: vm start Ghost 
+May 31 18:23:05.818 HYPERVISOR: exec_cmd: vm get_status Ghost 
+May 31 18:23:05.819 HYPERVISOR: exec_cmd: vm stop Ghost 
+May 31 18:23:06.011 VM: VM Ghost shutdown.
+May 31 18:23:06.012 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+May 31 18:23:06.014 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+May 31 18:23:06.014 VM: VM Ghost destroyed.
+May 31 18:23:06.028 HYPERVISOR: exec_cmd: vm set_ghost_status R1 2 
+May 31 18:23:06.029 HYPERVISOR: exec_cmd: vm set_ghost_file R1 C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide4\ex2\project-files\dynamips\c7200-adventerprisek9-mz.151-4.M2.image-512.ghost 
+May 31 18:23:06.029 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 18:23:06.043 HYPERVISOR: exec_cmd: vm set_config R1 configs\i1_startup-config.cfg configs\i1_private-config.cfg 
+May 31 18:23:06.044 HYPERVISOR: exec_cmd: vm start R1 
+May 31 18:40:06.758 HYPERVISOR: exec_cmd: vm extract_config R1 
+Jun 01 01:32:10.147 HYPERVISOR: exec_cmd: vm get_status R1 
+Jun 01 01:32:10.149 HYPERVISOR: exec_cmd: vm stop R1 
+Jun 01 01:32:10.304 VM: VM R1 shutdown.
+Jun 01 01:32:10.306 HYPERVISOR: exec_cmd: vm extract_config R1 
+Jun 01 01:32:12.090 HYPERVISOR: exec_cmd: vm get_status R1 
+Jun 01 01:32:12.093 HYPERVISOR: exec_cmd: vm extract_config R1 
+Jun 01 01:32:12.101 HYPERVISOR: exec_cmd: vm delete R1 
+Jun 01 01:32:12.101 VM: VM R1 destroyed.
+Jun 01 01:32:12.109 HYPERVISOR: exec_cmd: hypervisor stop 
+Jun 01 01:32:12.562 HYPERVISOR: Stopped.
+Jun 01 01:32:12.562 GENERAL: reset done.

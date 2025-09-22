@@ -1,0 +1,16 @@
+Mar 23 19:20:33.874 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Mar 23 19:20:33.876 HYPERVISOR: Started on IP = localhost, TCP port = 61624.
+Mar 23 19:20:34.362 HYPERVISOR: exec_cmd: hypervisor version 
+Mar 23 19:20:34.363 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide2\ex2\project-files\dynamips 
+Mar 23 19:20:34.363 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide2\ex2\project-files\dynamips
+Mar 23 19:20:34.363 HYPERVISOR: exec_cmd: ethsw create Switch3 
+Mar 23 19:20:39.778 HYPERVISOR: exec_cmd: nio create_udp udp-862c1ef2-b55e-4a9d-ad37-91ea9da9b718 20057 127.0.0.1 20056 
+Mar 23 19:20:39.792 HYPERVISOR: exec_cmd: ethsw add_nio Switch3 udp-862c1ef2-b55e-4a9d-ad37-91ea9da9b718 
+Mar 23 19:20:39.815 HYPERVISOR: exec_cmd: ethsw set_access_port Switch3 udp-862c1ef2-b55e-4a9d-ad37-91ea9da9b718 1 
+Mar 23 19:20:39.952 HYPERVISOR: exec_cmd: nio create_udp udp-8a4309cc-3b3a-40d3-8832-fd61f080cebd 20062 127.0.0.1 20063 
+Mar 23 19:20:39.953 HYPERVISOR: exec_cmd: ethsw add_nio Switch3 udp-8a4309cc-3b3a-40d3-8832-fd61f080cebd 
+Mar 23 19:20:39.971 HYPERVISOR: exec_cmd: ethsw set_access_port Switch3 udp-8a4309cc-3b3a-40d3-8832-fd61f080cebd 1 
+Mar 24 11:07:29.746 HYPERVISOR: exec_cmd: ethsw delete Switch3 
+Mar 24 11:07:29.792 HYPERVISOR: exec_cmd: hypervisor stop 
+Mar 24 11:07:29.897 HYPERVISOR: Stopped.
+Mar 24 11:07:29.897 GENERAL: reset done.

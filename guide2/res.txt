@@ -1,0 +1,64 @@
+2.a Ao router 1 foi adicionada a rede .24, enquanto que no router 2 foi adicionada a rede .13; isto deve-se ao RIP dar a conhecer todas as redes que um router pode aceder até um certo limite. A rede 192.1.1.0 é um rede transit pois é uma rede que recebe RIP responses, da mesma forma que todas as outras redes transito responsáveis por retransmitir informação.
+
+2.b port 520. ip origem: ip do router. ip destino: 224.0.0.0
+
+2.c RIP response - são enviadas a cada 2 segundos
+
+2.d -----
+
+2.e 192.1.1.0 é agora uma rede stub pois não recebe frames de RIP.
+
+2.f As redes que aparecem no distance vector de cada router são:
+192.1.1.0 sempre
+
+do R2: aparece também a rede 192.0.24.0
+
+do R1: aparece a rede 192.0.13.0
+
+2.h O router master é o Router 1, que envia os pacotes de VRRP para a rede 192.1.1.0. A gateway é 192.1.1.1.
+
+2.i O router master é agora o Router 2 por causa do link failure. Os pacotes de VRRP veem da interface f1/0 (192.1.1.2) que é agora a gateway da rede 192.1.1.0.
+
+2.j master passa a ser 192.1.1.1
+
+2.k
+
+3.a -------
+
+3.b Origin: router interface IP Destination: 224.0.0.5
+
+3.c OSPF Hello packets are being sent about every 5 seconds to eachother
+
+3.d 192.1.1.2 - DR; 192.1.1.1 - BDR 
+
+3.e
+
+3.f
+
+3.g
+
+3.h
+
+3.i
+
+3.j
+
+3.k
+
+3.l as routing tables de cada um perderam as rotas adicionais que passavam pela rede transito 192.0.24.0/24. O router2 enviou um update porque já não tinha acesso a várias redes, seguido de um acknowledge pelo router1.
+
+3.m
+
+3.n 
+Both routes are type 2 because R1 & R2 are connected to autonomous systems.
+
+3.o The new LSA was created when the default route was configured on R5.
+
+3.p Nothing changes because the previous default path that was configured has a lower cost than "3"
+
+3.q There is a new default route coming from router 3 and 2, with a cost of 6.
+
+4.a a) That happens because theres no advertisement to other routers to share the rest of the networks with different protocols.
+b)since router 3 is the only one participating in both protocols, he learns all routes, including the default route in ospf advertised from r5
+
+4.b

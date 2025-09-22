@@ -1,0 +1,103 @@
+May 31 11:52:23.510 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+May 31 11:52:23.510 HYPERVISOR: Started on IP = localhost, TCP port = 50346.
+May 31 11:52:23.990 HYPERVISOR: exec_cmd: hypervisor version 
+May 31 11:52:23.990 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\dynamips 
+May 31 11:52:23.990 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\dynamips
+May 31 11:52:23.990 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\dynamips\80e7bd95-384a-47b6-ac12-777655dc0ae6 
+May 31 11:52:24.006 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\dynamips\80e7bd95-384a-47b6-ac12-777655dc0ae6
+May 31 11:52:24.006 HYPERVISOR: exec_cmd: vm create R1 1 c7200 
+May 31 11:52:24.010 VM: VM R1 created.
+May 31 11:52:24.012 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5017 
+May 31 11:52:24.012 HYPERVISOR: exec_cmd: c7200 get_mac_addr R1 
+May 31 11:52:24.012 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 11:52:24.012 HYPERVISOR: exec_cmd: vm slot_add_binding R1 0 0 C7200-IO-FE 
+May 31 11:52:24.012 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+May 31 11:52:24.012 HYPERVISOR: exec_cmd: vm set_exec_area R1 64 
+May 31 11:52:24.017 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/maria/GNS3/images/IOS/c7200-adventerprisek9-mz.151-4.M2.image 
+May 31 11:52:24.017 HYPERVISOR: exec_cmd: c7200 set_mac_addr R1 ca01.1edc.0000 
+May 31 11:52:24.017 HYPERVISOR: exec_cmd: vm set_nvram R1 512 
+May 31 11:52:24.017 HYPERVISOR: exec_cmd: vm set_ram R1 512 
+May 31 11:52:24.021 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 11:52:24.021 HYPERVISOR: exec_cmd: vm slot_remove_binding R1 0 0 
+May 31 11:52:24.021 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 11:52:24.021 HYPERVISOR: exec_cmd: vm slot_add_binding R1 0 0 C7200-IO-2FE 
+May 31 11:52:24.021 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 11:52:24.021 HYPERVISOR: exec_cmd: vm slot_add_binding R1 1 0 PA-2FE-TX 
+May 31 11:52:27.808 HYPERVISOR: exec_cmd: nio create_udp udp-8a980594-386f-4fba-a571-f631bc82fc88 20004 127.0.0.1 20005 
+May 31 11:52:28.123 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-8a980594-386f-4fba-a571-f631bc82fc88 
+May 31 11:52:28.123 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 11:52:28.887 HYPERVISOR: exec_cmd: nio create_udp udp-74b115a2-37b5-4aed-a045-9ebf395616b2 20016 127.0.0.1 20017 
+May 31 11:52:28.891 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 1 0 udp-74b115a2-37b5-4aed-a045-9ebf395616b2 
+May 31 11:52:28.891 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 11:52:30.590 HYPERVISOR: exec_cmd: nio create_udp udp-6795ffd0-c954-4816-a75b-8a0a86084e94 20044 127.0.0.1 20045 
+May 31 11:52:30.594 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 1 udp-6795ffd0-c954-4816-a75b-8a0a86084e94 
+May 31 11:52:30.594 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 11:54:39.229 HYPERVISOR: exec_cmd: vm create Ghost 0 c7200 
+May 31 11:54:39.229 VM: VM Ghost created.
+May 31 11:54:39.233 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/maria/GNS3/images/IOS/c7200-adventerprisek9-mz.151-4.M2.image 
+May 31 11:54:39.235 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+May 31 11:54:39.237 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\dynamips\c7200-adventerprisek9-mz.151-4.M2.image-512.ghost 
+May 31 11:54:39.237 HYPERVISOR: exec_cmd: vm set_ram Ghost 512 
+May 31 11:54:39.237 HYPERVISOR: exec_cmd: vm get_status Ghost 
+May 31 11:54:39.266 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+May 31 11:54:39.266 HYPERVISOR: exec_cmd: vm start Ghost 
+May 31 11:54:39.788 HYPERVISOR: exec_cmd: vm get_status Ghost 
+May 31 11:54:39.790 HYPERVISOR: exec_cmd: vm stop Ghost 
+May 31 11:54:39.940 VM: VM Ghost shutdown.
+May 31 11:54:39.942 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+May 31 11:54:39.944 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+May 31 11:54:39.944 VM: VM Ghost destroyed.
+May 31 11:54:39.965 HYPERVISOR: exec_cmd: vm set_ghost_status R1 2 
+May 31 11:54:39.965 HYPERVISOR: exec_cmd: vm set_ghost_file R1 C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\dynamips\c7200-adventerprisek9-mz.151-4.M2.image-512.ghost 
+May 31 11:54:39.967 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 11:54:39.982 HYPERVISOR: exec_cmd: vm set_config R1 configs\i1_startup-config.cfg configs\i1_private-config.cfg 
+May 31 11:54:39.986 HYPERVISOR: exec_cmd: vm start R1 
+May 31 11:55:10.310 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 11:57:40.355 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 12:01:10.418 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 12:18:41.947 HYPERVISOR: exec_cmd: nio bind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 capture 
+May 31 12:18:41.948 HYPERVISOR: exec_cmd: nio setup_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 en10mb C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\captures\R1_FastEthernet01_to_R4_FastEthernet00.pcap 
+May 31 12:20:40.688 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 12:21:40.719 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 12:44:06.115 HYPERVISOR: exec_cmd: nio unbind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 
+May 31 14:37:12.014 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 15:14:28.527 HYPERVISOR: exec_cmd: nio bind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 capture 
+May 31 15:14:28.527 HYPERVISOR: exec_cmd: nio setup_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 en10mb C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\captures\R1_FastEthernet01_to_R4_FastEthernet00.pcap 
+May 31 15:16:34.314 HYPERVISOR: exec_cmd: nio unbind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 
+May 31 15:16:38.239 HYPERVISOR: exec_cmd: nio bind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 capture 
+May 31 15:16:38.239 HYPERVISOR: exec_cmd: nio setup_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 en10mb C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\captures\R1_FastEthernet01_to_R4_FastEthernet00.pcap 
+May 31 15:52:32.922 HYPERVISOR: exec_cmd: nio unbind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 
+May 31 15:52:34.773 HYPERVISOR: exec_cmd: nio bind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 capture 
+May 31 15:52:34.773 HYPERVISOR: exec_cmd: nio setup_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 en10mb C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\captures\R1_FastEthernet01_to_R4_FastEthernet00.pcap 
+May 31 15:58:23.111 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 15:59:23.143 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 16:02:24.331 HYPERVISOR: exec_cmd: nio unbind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 
+May 31 16:02:26.072 HYPERVISOR: exec_cmd: nio bind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 capture 
+May 31 16:02:26.073 HYPERVISOR: exec_cmd: nio setup_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 en10mb C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\captures\R1_FastEthernet01_to_R4_FastEthernet00.pcap 
+May 31 16:15:23.350 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 16:18:21.279 HYPERVISOR: exec_cmd: nio unbind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 
+May 31 16:18:28.301 HYPERVISOR: exec_cmd: nio bind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 capture 
+May 31 16:18:28.301 HYPERVISOR: exec_cmd: nio setup_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 en10mb C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\captures\R1_FastEthernet01_to_R4_FastEthernet00.pcap 
+May 31 16:23:58.804 HYPERVISOR: exec_cmd: nio unbind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 
+May 31 16:24:01.660 HYPERVISOR: exec_cmd: nio bind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 capture 
+May 31 16:24:01.660 HYPERVISOR: exec_cmd: nio setup_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 en10mb C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\captures\R1_FastEthernet01_to_R4_FastEthernet00.pcap 
+May 31 16:31:27.698 HYPERVISOR: exec_cmd: nio unbind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 
+May 31 16:31:31.355 HYPERVISOR: exec_cmd: nio bind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 capture 
+May 31 16:31:31.355 HYPERVISOR: exec_cmd: nio setup_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 en10mb C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\captures\R1_FastEthernet01_to_R4_FastEthernet00.pcap 
+May 31 17:16:21.949 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 17:25:22.139 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 18:06:38.985 HYPERVISOR: exec_cmd: nio unbind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 
+May 31 18:06:41.944 HYPERVISOR: exec_cmd: nio bind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 capture 
+May 31 18:06:41.944 HYPERVISOR: exec_cmd: nio setup_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 en10mb C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide3\ex3\project-files\captures\R1_FastEthernet01_to_R4_FastEthernet00.pcap 
+May 31 18:14:07.001 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 18:14:07.004 HYPERVISOR: exec_cmd: vm stop R1 
+May 31 18:14:07.144 VM: VM R1 shutdown.
+May 31 18:14:07.147 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 18:14:07.159 HYPERVISOR: exec_cmd: nio unbind_filter udp-6795ffd0-c954-4816-a75b-8a0a86084e94 2 
+May 31 18:14:08.221 HYPERVISOR: exec_cmd: vm get_status R1 
+May 31 18:14:08.221 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 31 18:14:08.224 HYPERVISOR: exec_cmd: vm delete R1 
+May 31 18:14:08.224 VM: VM R1 destroyed.
+May 31 18:14:08.226 HYPERVISOR: exec_cmd: hypervisor stop 
+May 31 18:14:08.524 HYPERVISOR: Stopped.
+May 31 18:14:08.524 GENERAL: reset done.

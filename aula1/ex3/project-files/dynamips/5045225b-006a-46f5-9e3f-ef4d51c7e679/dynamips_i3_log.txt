@@ -1,0 +1,60 @@
+Feb 17 16:30:21.159 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Feb 17 16:30:21.160 HYPERVISOR: Started on IP = localhost, TCP port = 52016.
+Feb 17 16:30:21.652 HYPERVISOR: exec_cmd: hypervisor version 
+Feb 17 16:30:21.652 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\aula1\ex1_template\project-files\dynamips 
+Feb 17 16:30:21.653 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\aula1\ex1_template\project-files\dynamips
+Feb 17 16:30:21.653 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\aula1\ex1_template\project-files\dynamips\5045225b-006a-46f5-9e3f-ef4d51c7e679 
+Feb 17 16:30:21.653 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\aula1\ex1_template\project-files\dynamips\5045225b-006a-46f5-9e3f-ef4d51c7e679
+Feb 17 16:30:21.654 HYPERVISOR: exec_cmd: vm create ESW3 3 c3725 
+Feb 17 16:30:21.655 VM: VM ESW3 created.
+Feb 17 16:30:21.656 HYPERVISOR: exec_cmd: vm set_con_tcp_port ESW3 5020 
+Feb 17 16:30:21.656 HYPERVISOR: exec_cmd: c3725 get_mac_addr ESW3 
+Feb 17 16:30:21.657 HYPERVISOR: exec_cmd: vm set_disk0 ESW3 1 
+Feb 17 16:30:21.657 HYPERVISOR: exec_cmd: vm set_exec_area ESW3 64 
+Feb 17 16:30:21.659 HYPERVISOR: exec_cmd: vm set_ios ESW3 C:/Users/maria/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.image 
+Feb 17 16:30:21.659 HYPERVISOR: exec_cmd: c3725 set_mac_addr ESW3 c203.60f0.0000 
+Feb 17 16:30:21.660 HYPERVISOR: exec_cmd: vm set_nvram ESW3 256 
+Feb 17 16:30:21.661 HYPERVISOR: exec_cmd: vm get_status ESW3 
+Feb 17 16:30:21.661 HYPERVISOR: exec_cmd: vm slot_add_binding ESW3 1 0 NM-16ESW 
+Feb 17 16:30:23.596 HYPERVISOR: exec_cmd: nio create_udp udp-f213917c-4224-4485-b776-d198ec5139a9 20022 127.0.0.1 20023 
+Feb 17 16:30:23.908 HYPERVISOR: exec_cmd: vm slot_add_nio_binding ESW3 1 15 udp-f213917c-4224-4485-b776-d198ec5139a9 
+Feb 17 16:30:23.909 HYPERVISOR: exec_cmd: vm get_status ESW3 
+Feb 17 16:30:24.063 HYPERVISOR: exec_cmd: nio create_udp udp-a02ffbc6-e0ad-45df-926e-ef3e2f663426 20032 127.0.0.1 20033 
+Feb 17 16:30:24.083 HYPERVISOR: exec_cmd: vm slot_add_nio_binding ESW3 1 0 udp-a02ffbc6-e0ad-45df-926e-ef3e2f663426 
+Feb 17 16:30:24.085 HYPERVISOR: exec_cmd: vm get_status ESW3 
+Feb 17 16:30:24.149 HYPERVISOR: exec_cmd: nio create_udp udp-059a98c7-019d-4468-b708-1e3853cce223 20036 127.0.0.1 20037 
+Feb 17 16:30:24.152 HYPERVISOR: exec_cmd: vm slot_add_nio_binding ESW3 1 1 udp-059a98c7-019d-4468-b708-1e3853cce223 
+Feb 17 16:30:24.153 HYPERVISOR: exec_cmd: vm get_status ESW3 
+Feb 17 16:36:25.772 HYPERVISOR: exec_cmd: vm set_ghost_status ESW3 2 
+Feb 17 16:36:25.788 HYPERVISOR: exec_cmd: vm set_ghost_file ESW3 C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\aula1\ex1_template\project-files\dynamips\c3725-adventerprisek9-mz.124-25d.image-128.ghost 
+Feb 17 16:36:25.789 HYPERVISOR: exec_cmd: vm get_status ESW3 
+Feb 17 16:36:25.804 HYPERVISOR: exec_cmd: vm set_config ESW3 configs\i3_startup-config.cfg 
+Feb 17 16:36:25.804 HYPERVISOR: exec_cmd: vm start ESW3 
+Feb 17 16:48:26.404 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 16:48:26.432 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 16:48:37.890 HYPERVISOR: exec_cmd: vm get_status ESW3 
+Feb 17 16:48:37.891 HYPERVISOR: exec_cmd: vm stop ESW3 
+Feb 17 16:48:38.054 VM: VM ESW3 shutdown.
+Feb 17 16:48:38.091 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 16:52:40.601 HYPERVISOR: exec_cmd: vm set_ghost_status ESW3 2 
+Feb 17 16:52:40.614 HYPERVISOR: exec_cmd: vm set_ghost_file ESW3 C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\aula1\ex1_template\project-files\dynamips\c3725-adventerprisek9-mz.124-25d.image-128.ghost 
+Feb 17 16:52:40.615 HYPERVISOR: exec_cmd: vm get_status ESW3 
+Feb 17 16:52:40.628 HYPERVISOR: exec_cmd: vm set_config ESW3 configs\i3_startup-config.cfg 
+Feb 17 16:52:40.629 HYPERVISOR: exec_cmd: vm start ESW3 
+Feb 17 17:04:41.236 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 17:04:41.264 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 17:29:41.840 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 17:29:41.868 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 17:30:11.856 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 17:30:11.884 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 17:43:42.152 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 17:43:42.178 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 17:49:33.413 HYPERVISOR: exec_cmd: vm get_status ESW3 
+Feb 17 17:49:33.460 HYPERVISOR: exec_cmd: vm stop ESW3 
+Feb 17 17:49:33.607 VM: VM ESW3 shutdown.
+Feb 17 17:49:33.642 HYPERVISOR: exec_cmd: vm extract_config ESW3 
+Feb 17 17:50:22.117 HYPERVISOR: exec_cmd: vm set_ghost_status ESW3 2 
+Feb 17 17:50:22.118 HYPERVISOR: exec_cmd: vm set_ghost_file ESW3 C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\aula1\ex1_template\project-files\dynamips\c3725-adventerprisek9-mz.124-25d.image-128.ghost 
+Feb 17 17:50:22.119 HYPERVISOR: exec_cmd: vm get_status ESW3 
+Feb 17 17:50:22.132 HYPERVISOR: exec_cmd: vm set_config ESW3 configs\i3_startup-config.cfg 
+Feb 17 17:50:22.133 HYPERVISOR: exec_cmd: vm start ESW3 

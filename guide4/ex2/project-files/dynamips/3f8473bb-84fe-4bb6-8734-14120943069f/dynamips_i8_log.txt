@@ -1,0 +1,37 @@
+May 26 15:16:11.235 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+May 26 15:16:11.238 HYPERVISOR: Started on IP = localhost, TCP port = 50523.
+May 26 15:16:11.712 HYPERVISOR: exec_cmd: hypervisor version 
+May 26 15:16:11.718 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide4\ex2\project-files\dynamips 
+May 26 15:16:11.720 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide4\ex2\project-files\dynamips
+May 26 15:16:11.720 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide4\ex2\project-files\dynamips\3f8473bb-84fe-4bb6-8734-14120943069f 
+May 26 15:16:11.720 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide4\ex2\project-files\dynamips\3f8473bb-84fe-4bb6-8734-14120943069f
+May 26 15:16:11.721 HYPERVISOR: exec_cmd: vm create R8 8 c7200 
+May 26 15:16:11.723 VM: VM R8 created.
+May 26 15:16:11.723 HYPERVISOR: exec_cmd: vm set_con_tcp_port R8 5034 
+May 26 15:16:11.723 HYPERVISOR: exec_cmd: c7200 get_mac_addr R8 
+May 26 15:16:11.723 HYPERVISOR: exec_cmd: vm get_status R8 
+May 26 15:16:11.723 HYPERVISOR: exec_cmd: vm slot_add_binding R8 0 0 C7200-IO-FE 
+May 26 15:16:11.725 HYPERVISOR: exec_cmd: vm set_disk0 R8 0 
+May 26 15:16:11.725 HYPERVISOR: exec_cmd: vm set_exec_area R8 64 
+May 26 15:16:11.727 HYPERVISOR: exec_cmd: vm set_ios R8 C:/Users/maria/GNS3/images/IOS/c7200-adventerprisek9-mz.151-4.M2.image 
+May 26 15:16:11.729 HYPERVISOR: exec_cmd: c7200 set_mac_addr R8 ca08.81dc.0000 
+May 26 15:16:11.730 HYPERVISOR: exec_cmd: vm set_nvram R8 512 
+May 26 15:16:11.730 HYPERVISOR: exec_cmd: vm set_ram R8 512 
+May 26 15:16:11.730 HYPERVISOR: exec_cmd: vm get_status R8 
+May 26 15:16:11.730 HYPERVISOR: exec_cmd: vm slot_remove_binding R8 0 0 
+May 26 15:16:11.732 HYPERVISOR: exec_cmd: vm get_status R8 
+May 26 15:16:11.732 HYPERVISOR: exec_cmd: vm slot_add_binding R8 0 0 C7200-IO-2FE 
+May 26 15:16:11.732 HYPERVISOR: exec_cmd: vm get_status R8 
+May 26 15:16:11.732 HYPERVISOR: exec_cmd: vm slot_add_binding R8 1 0 PA-2FE-TX 
+May 26 15:16:19.785 HYPERVISOR: exec_cmd: nio create_udp udp-79f85623-d187-4cfb-b4fd-369279626789 20064 127.0.0.1 20065 
+May 26 15:16:20.128 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R8 0 0 udp-79f85623-d187-4cfb-b4fd-369279626789 
+May 26 15:16:20.128 HYPERVISOR: exec_cmd: vm get_status R8 
+May 26 15:16:20.225 HYPERVISOR: exec_cmd: nio create_udp udp-6d98da92-f586-4194-a25d-e24ab9d70a79 20068 127.0.0.1 20069 
+May 26 15:16:20.227 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R8 0 1 udp-6d98da92-f586-4194-a25d-e24ab9d70a79 
+May 26 15:16:20.227 HYPERVISOR: exec_cmd: vm get_status R8 
+May 26 15:18:20.341 HYPERVISOR: exec_cmd: vm set_ghost_status R8 2 
+May 26 15:18:20.342 HYPERVISOR: exec_cmd: vm set_ghost_file R8 C:\Users\maria\OneDrive\Desktop\Uni\2\RC-II\guide4\ex2\project-files\dynamips\c7200-adventerprisek9-mz.151-4.M2.image-512.ghost 
+May 26 15:18:20.342 HYPERVISOR: exec_cmd: vm get_status R8 
+May 26 15:18:20.358 HYPERVISOR: exec_cmd: vm set_config R8 configs\i8_startup-config.cfg configs\i8_private-config.cfg 
+May 26 15:18:20.358 HYPERVISOR: exec_cmd: vm start R8 
+May 26 15:18:50.697 HYPERVISOR: exec_cmd: vm extract_config R8 
